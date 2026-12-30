@@ -22,7 +22,15 @@
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <Text Include="all_error.log" />
+    <Text Include="blank.log" />
+    <Text Include="empty.log" />
+    <Text Include="invalid.log" />
+    <Text Include="normal.log" />
+    <Text Include="no_error.log" />
     <Text Include="sample.log" />
+    <Text Include="server.log" />
+    <Text Include="unknown_level.log" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>

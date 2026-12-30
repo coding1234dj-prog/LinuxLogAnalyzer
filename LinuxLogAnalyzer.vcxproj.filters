@@ -23,5 +23,29 @@
     <Text Include="sample.log">
       <Filter>資源檔</Filter>
     </Text>
+    <Text Include="normal.log">
+      <Filter>資源檔</Filter>
+    </Text>
+    <Text Include="invalid.log">
+      <Filter>資源檔</Filter>
+    </Text>
+    <Text Include="blank.log">
+      <Filter>資源檔</Filter>
+    </Text>
+    <Text Include="no_error.log">
+      <Filter>資源檔</Filter>
+    </Text>
+    <Text Include="all_error.log">
+      <Filter>資源檔</Filter>
+    </Text>
+    <Text Include="unknown_level.log">
+      <Filter>資源檔</Filter>
+    </Text>
+    <Text Include="server.log">
+      <Filter>資源檔</Filter>
+    </Text>
+    <Text Include="empty.log">
+      <Filter>資源檔</Filter>
+    </Text>
   </ItemGroup>
 </Project>

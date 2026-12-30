@@ -15,10 +15,10 @@ struct LogEntry {
 };
 
 
-int main()
+int main(int argc, char* argv[])
 {
     // 1. 開啟 sample.log
-    ifstream file("sample.log");
+    ifstream file("empty.log");
 
     // 2. 確認檔案是否成功開啟
     // 如果失敗，輸出錯誤訊息並結束程式
@@ -30,6 +30,7 @@ int main()
     string line;
     vector<LogEntry> logs;
     vector<string> invalidEntries;
+    map<string, int> levelCount;
     map<string, int> errorCount;
 
     // 4. 宣告計算行數的變數
@@ -55,7 +56,10 @@ int main()
             continue;
         }
 
-        errorCount.operator[](level)++; // 將對應的 Value 加 1
+        if (level == "ERROR") {
+            errorCount.operator[](service)++; // 將對應的 Value 加 1
+        }
+        levelCount.operator[](level)++; // 將對應的 Value 加 1
         // regular expression to validate timestamp format
         logs.push_back({ timestamp, service, level, message });
 
@@ -77,10 +81,17 @@ int main()
     cout << "總行數: " << totalLines << endl;
     cout << "有效日誌: " << logs.size() << endl;
     cout << "無效日誌: " << invalidEntries.size() << endl;
-    cout << "ERROR 數量: " << errorCount["ERROR"] << endl;
-    cout << "WARNING 數量: " << errorCount["WARNING"] << endl;
-    cout << "INFO 數量: " << errorCount["INFO"] << endl;
     cout << "空行數: " << emptyLines << endl;
+
+	cout << "========== Level Statistics ==========" << endl;
+    cout << "ERROR 數量: " <<levelCount["ERROR"] << endl;
+    cout << "WARNING 數量: " << levelCount["WARNING"] << endl;
+    cout << "INFO 數量: " << levelCount["INFO"] << endl;
+
+	cout << "========== Service ERROR Statistics ==========" << endl;
+	for (const auto& service : errorCount) {
+		cout  << service.first <<": " << service.second << endl;
+	}
 
     return 0;
 }
