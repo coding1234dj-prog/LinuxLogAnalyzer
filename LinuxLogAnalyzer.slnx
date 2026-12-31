@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="LinuxLogAnalyzer.vcxproj" />
+  <Project Path="LinuxLogAnalyzer.vcxproj" Id="9cdc774b-3c0a-441e-b3c4-06e4abdb5ad6" />
 </Solution>

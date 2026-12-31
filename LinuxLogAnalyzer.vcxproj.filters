@@ -20,31 +20,31 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <Text Include="sample.log">
+    <Text Include="log\all_error.log">
       <Filter>資源檔</Filter>
     </Text>
-    <Text Include="normal.log">
+    <Text Include="log\blank.log">
       <Filter>資源檔</Filter>
     </Text>
-    <Text Include="invalid.log">
+    <Text Include="log\empty.log">
       <Filter>資源檔</Filter>
     </Text>
-    <Text Include="blank.log">
+    <Text Include="log\invalid.log">
       <Filter>資源檔</Filter>
     </Text>
-    <Text Include="no_error.log">
+    <Text Include="log\no_error.log">
       <Filter>資源檔</Filter>
     </Text>
-    <Text Include="all_error.log">
+    <Text Include="log\normal.log">
       <Filter>資源檔</Filter>
     </Text>
-    <Text Include="unknown_level.log">
+    <Text Include="log\sample.log">
       <Filter>資源檔</Filter>
     </Text>
-    <Text Include="server.log">
+    <Text Include="log\server.log">
       <Filter>資源檔</Filter>
     </Text>
-    <Text Include="empty.log">
+    <Text Include="log\unknown_level.log">
       <Filter>資源檔</Filter>
     </Text>
   </ItemGroup>
